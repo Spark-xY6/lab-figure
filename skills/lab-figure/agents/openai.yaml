@@ -1,4 +1,4 @@
 interface:
   display_name: "Lab Figure"
-  short_description: "按科学问题设计和修改论文图，检查组图、图注及矢量文字可编辑性"
-  default_prompt: "请用 $lab-figure 审阅这张论文图，指出最难读的比较和最小修改方案，暂时不要改文件。"
+  short_description: "按实际位置设计论文图、A4 组版，识别假矢量与拆字，保护手工修改"
+  default_prompt: "请用 $lab-figure 看这张论文图。指出最难读的比较，按当前单图或整图阶段给出最小修改建议，先别改原件。"

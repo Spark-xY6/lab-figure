@@ -1,4 +1,4 @@
-# Include only the skill, its reviewed helper and public collaboration files.
+# Include only the skill, its reviewed helpers and public collaboration files.
 *
 !*/
 !/.gitignore
@@ -12,3 +12,4 @@
 !/skills/lab-figure/agents/openai.yaml
 !/skills/lab-figure/references/*.md
 !/skills/lab-figure/scripts/figure_delta.py
+!/skills/lab-figure/scripts/figure_layers.py
