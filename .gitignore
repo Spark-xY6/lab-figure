@@ -1,0 +1,13 @@
+# Keep private project material out of a documentation-only skill repository.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/.github/PULL_REQUEST_TEMPLATE.md
+!/.github/ISSUE_TEMPLATE/feedback.md
+!/skills/lab-figure/SKILL.md
+!/skills/lab-figure/LICENSE
+!/skills/lab-figure/agents/openai.yaml
+!/skills/lab-figure/references/*.md

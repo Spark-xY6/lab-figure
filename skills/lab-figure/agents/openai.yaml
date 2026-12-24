@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lab Figure"
+  short_description: "按科学问题设计和修改论文图，检查组图、图注及矢量文字可编辑性"
+  default_prompt: "请用 $lab-figure 审阅这张论文图，指出最难读的比较和最小修改方案，暂时不要改文件。"
