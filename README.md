@@ -1,22 +1,33 @@
 # Lab Figure · 科研绘图助手
 
-用一句话说清要比较什么，再让图把这件事画明白。Lab Figure 是一个独立的中文 Agent Skill，适合论文单图、组图、图形摘要和图注，也能帮你找出换机器后字体或版式出错的原因。
+让助手“只挪一下图例”，结果整张图都变了？电脑上看得很清楚，缩进论文就看不清字？Lab Figure 把选图、组图、局部修改和导出检查整理成一套中文绘图规则，供 Codex 等助手按需使用。
 
-> **可以先这样试。** `$lab-figure 这两组各有 6 个点，只有组别和数值两列，能画配对连线吗？先讲理由，不要画图。`
->
-> 一个合适的回答会先核对两组是否来自同一批对象。只有点数相同，还不能确定谁和谁是一对。
+## 不装也能试
 
-## 安装
-
-**用 Codex** 时，在你准备使用它的机器上，把下面这一句发给 Codex。
+能读取 GitHub 的助手可以临时参考规则。复制下面这句就能试，无需上传自己的图。
 
 ```text
-请用 $skill-installer 从 https://github.com/Spark-xY6/lab-figure/tree/main/skills/lab-figure 安装 lab-figure。如果已经有同名技能，先检查差异，保留我的本地修改。
+请读取 https://github.com/Spark-xY6/lab-figure 里的 skills/lab-figure/SKILL.md 和相关参考文件，只在本次对话用，不安装。假设一幅图宽 120 mm，字号 10 pt，缩到论文里只剩 72 mm 宽。字会变多大？怎样改才能看得清？先给建议，不改文件。
 ```
 
-**手动安装** 可[下载 ZIP](https://github.com/Spark-xY6/lab-figure/archive/refs/heads/main.zip)，解压后把 [skills/lab-figure](skills/lab-figure/) 整个文件夹放进客户端的技能目录。确认目录层级是 `lab-figure/SKILL.md`，同级保留 `references`、`agents` 和 `LICENSE`。刷新技能列表或新开会话，输入 `$lab-figure` 试用。
+**示意例子，非真实结果。** 这时字只剩 6 pt。可以先按最终宽度重排，缩短重复标签，把位置还给数据和文字。若助手访问不了链接，把技能文件夹放到本地工作区，指定它读取其中的 `SKILL.md` 即可。
 
-技能本身只有文字和界面说明。审图、选图和讨论方案可以直接开始。实际作图使用你已有的绘图工具。多台电脑或服务器各自在自己的工具环境里使用同一份规则，无需共享账号、字体文件或私人设置。
+## 想常用，发一句话给 Codex
+
+```text
+请帮我安装 https://github.com/Spark-xY6/lab-figure 里的 lab-figure，按首页的安装说明操作。有同名版本先别覆盖。
+```
+
+安装后新开会话，输入 `$lab-figure`，接着说你想解决的问题。多台机器各装一次即可。技能本身只有文字和界面说明，实际作图沿用已有工具。
+
+<details>
+<summary>给安装助手的路径和备用方法</summary>
+
+- 仅当用户要求安装时，用 `$skill-installer` 安装 [skills/lab-figure](https://github.com/Spark-xY6/lab-figure/tree/main/skills/lab-figure)。有 Git 时优先用 `--method git`。遇到同名技能，先检查差异，保留本地修改。
+- 无法自动安装时，可[下载仓库 ZIP](https://github.com/Spark-xY6/lab-figure/archive/refs/heads/main.zip)，解压后取出 [skills/lab-figure](skills/lab-figure/) 整个文件夹。若拿到的是单独的技能包，解压后直接使用其中的 `lab-figure` 文件夹。
+- 把该文件夹放进客户端的技能目录。确认层级是 `lab-figure/SKILL.md`，同级保留 `references`、`agents` 和 `LICENSE`。临时使用时可只读本地文件，无需安装环境、运行脚本或提供账号凭据。
+
+</details>
 
 ## 常用问法
 
