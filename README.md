@@ -13,6 +13,9 @@ Lab Figure 是一个给智能助手用的科研绘图技能。**让读者一眼�
 | 一个量有好几个名字，换幅图就得重新背颜色 | 按第一次读稿的审稿人视角通读整版。统一同一量的名称、单位、方向与尺度。同一对象跨图同色，避开红绿对照，再用点形、位置或线型区分 |
 | PDF、SVG 看似矢量，实际只有底图能整体移动 | 分开查数据点、线、坐标和文字。按需要回到绘图源导出，保留原始照片和显微图的像素 |
 | 字能选中，改一个上下标就错位 | 分开核实活文字、整行文本框和目标软件重开试改。明确哪份能接着改，哪份适合印刷 |
+| 在 Illustrator 里移动一个分图，却把旁边的点也带走了 | 新图按分图编组，轴、点、文字各自可改。用副本试移再复位，对照相邻分图 |
+| Illustrator 中途闪退，几十个文件要从头来 | 在同一台电脑上串行操作。异常时保留现场，等用户手动处理，只补缺少验证的步骤 |
+| 单独的图很清楚，放进 Word 导出后散点变糊 | 对照实际导出的图页，定位透明度、粘贴和转换造成的变化，保留原始可编辑母版 |
 | 一页挤满等宽小图，或者一张图叠了太多东西 | 给主比较留足宽度。不同问题分开画，可比的图对齐坐标区，有差异的组保留各自的分布和结论 |
 | 单图看着合适，一放进论文就得整体缩小 | 单图阶段用自然画板。位置确定后，按整图里的实际宽高做每个 panel。论文整图按竖版 A4 组版，回看实际落位 |
 | 图里写了很多话，读完还得自己算差异 | 用共同基线、配对关系或等值线直接显示差异。保留读图需要的单位、条件、反例和不确定性 |
@@ -33,7 +36,7 @@ Lab Figure 是一个给智能助手用的科研绘图技能。**让读者一眼�
 
 - 仅当用户要求安装时，用 `$skill-installer` 安装 [skills/lab-figure](https://github.com/Spark-xY6/lab-figure/tree/main/skills/lab-figure)。有 Git 时优先用 `--method git`。遇到同名技能，先检查差异，保留本地修改。
 - 无法自动安装时，可[下载仓库 ZIP](https://github.com/Spark-xY6/lab-figure/archive/refs/heads/main.zip)，解压后取出 [skills/lab-figure](skills/lab-figure/) 整个文件夹。若拿到的是单独的技能包，解压后直接使用其中的 `lab-figure` 文件夹。
-- 把该文件夹放进客户端的技能目录。确认层级是 `lab-figure/SKILL.md`，同级保留 `references`、`agents`、`scripts` 和 `LICENSE`。
+- 把该文件夹放进客户端的技能目录。确认层级是 `lab-figure/SKILL.md`，同级保留 `references`、`agents`、`scripts`、`assets` 和 `LICENSE`。
 
 </details>
 
@@ -47,10 +50,18 @@ Lab Figure 是一个给智能助手用的科研绘图技能。**让读者一眼�
 | 设计新图 | `$lab-figure 我有不同条件下的效应量和区间，想让读者比较方向和幅度。先看数据定义和可比的原始论文面板，再给我一个组图方案。` |
 | 只审不改 | `$lab-figure 假设第一次看这张图，哪一处最容易误读？告诉我位置和理由，先别改文件。` |
 | 局部修改 | `$lab-figure 只缩小 b 的纵轴标题和刻度之间的空白。用原作图源，保持数据、配色和其他面板不变，另存副本。` |
+| 交给同学手改 | `$lab-figure 用我确认过的 AI 母版副本，只改指定轴题。试一下整框文字、上下标和线宽，按原格式保存重开，核对其他地方没动。` |
+| 闪退后继续 | `$lab-figure 先别重启 Illustrator。查上次做到哪个文件、哪一步，列出可以复用的结果和还没测的部分。` |
 | 跨机导出 | `$lab-figure 服务器画图，桌面端用 Illustrator 改字。请检查这份 SVG 的整行标签，列出还要在哪一步实际试改。` |
-| 核对图注 | `$lab-figure 对照最终组图和已有统计说明，核对样本单位、误差线与比较对象，缺的信息单独列出。` |
+| 核对图注 | `$lab-figure 整图标题概括发现，每个分图先说展示什么，把相同的统计说明合到末尾。照最终图核对编号、样本单位和误差线。` |
 
 只有截图时，助手可以指出读图和排版问题。精确重画需要可信的数据或可编辑源文件。可选的[文件结构检查](skills/lab-figure/references/export.md)和[改图前后对照](skills/lab-figure/references/revision.md)都在本地只读运行。它们不能保证零误改，也不能替代在目标编辑器里试改。
+
+## 用 Illustrator 改图
+
+优先把原生 AI 母版交给接着改图的人。普通 SVG 在浏览器里看起来完全正常，导入 Illustrator 后仍可能把一行字拆成好几个框。需要交付可编辑 PDF 或 SVG 时，每种格式都要在副本里改过，按原格式保存、关闭、重开，再检查改动还在不在。
+
+[Illustrator 实测与故障处理](skills/lab-figure/references/illustrator.md)里有两个虚构样件，可以先用来试手。一个测[分图移动](skills/lab-figure/assets/vector-panels.svg)，一个测[旋转文字和上下标](skills/lab-figure/assets/whole-label.svg)。日常使用无需启动 Illustrator。可选的 Windows 原生助手需要本机已有 Illustrator 和相应依赖，仅在明确选择原生模式后操作副本。只准备图源时不会启动编辑器。
 
 ## 想一起改进
 
@@ -66,6 +77,7 @@ Lab Figure 是一个给智能助手用的科研绘图技能。**让读者一眼�
 | 留白、字号、颜色和坐标 | [版式](skills/lab-figure/references/layout.md) |
 | 限定修改、复现和前后对照 | [局部改图](skills/lab-figure/references/revision.md) |
 | 机器差异、交接和可编辑性 | [跨机器工作](skills/lab-figure/references/environments.md) · [矢量导出](skills/lab-figure/references/export.md) |
+| Illustrator 文字、分组、闪退、续跑和同版复用 | [实测与故障处理](skills/lab-figure/references/illustrator.md) |
 | 图注、图像和交付检查 | [图注与交付](skills/lab-figure/references/captions.md) |
 
 ## 来源和许可

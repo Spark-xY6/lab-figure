@@ -1,6 +1,6 @@
 ---
 name: lab-figure
-description: "科研绘图、论文 A4 组图、单个 panel 适配、图形摘要、图注、局部改图和审图。处理图不直观、文字太多、排版拥挤、假矢量、转曲或拆字，检查 SVG、PDF、Illustrator 编辑与跨机导出。Use for scientific figures, panel layout, captions and vector checks."
+description: "科研绘图、论文 A4 组图、分图适配、图形摘要、图注、局部改图和审图。处理比较不直观、排版拥挤、假矢量、字体回退、拆字与上下标错位。检查 Adobe Illustrator（AI）整框编辑、分图编组、保存重开、异常恢复、SVG/PDF 导出及 Word 插图。Use for scientific figures, captions and editable artwork."
 license: Apache-2.0
 ---
 
@@ -14,7 +14,9 @@ license: Apache-2.0
 
 **同类图共用一套实际尺寸。** 对齐箱宽、箱间距、线宽、点径和文字层级。面板宽度不同，优先调整外侧留白。统一画法不能抹平数据差异。见[同类图的尺寸](references/publication.md#同类图的尺寸)。
 
-**母版必须保留整行活文字和独立矢量图元。** 查字体回退、拆字和异常字距。在目标编辑器副本里试改文字及图形，保存重开。转曲版只作印刷副本。缺少原生验证明确说明，不宣称已可编辑。见[交付能接着改的母版](references/publication.md#交付能接着改的母版)。
+**让作者既能移动整个分图，也能改其中的一个点或一个下标。** 新组图按分图和用途编组。沿用已认可的手改母版，默认保留原分组。区分 AI 手改母版、编辑 PDF、通用 SVG、Illustrator 专用 SVG 和稿件显示副本。按[Illustrator 验收](references/illustrator.md)逐格式核对真实矢量、整框文字、独立图元、同格式保存重开和最终外观。标出本次实测、同版复用和未验证的范围。
+
+**只读审图不启动 Illustrator。** 需要自动实测时，同一工作站只运行一个任务。遇到崩溃、超时或失联，停止后续原生调用，保留报错给用户手动处理，禁止强退、代发报告或循环重启。按[中断恢复](references/illustrator.md#中断后怎样继续)只补未完成的步骤。
 
 **标明依据。** 标出 *n* 及单位、已有区间和必要的比较。少量指定比较用横线，完整两两比较可用[分组字母](references/publication.md#多组比较和样本量)。统计标记不能代替效应量。
 
@@ -30,9 +32,10 @@ license: Apache-2.0
 | “只把 b 的图例移近些” | [局部修改](references/revision.md)和[间距排查](references/layout.md) | 用原图源做最小改动，核对目标、相邻区域和整图，保留原件 |
 | “设计一张新图”或明确要求重新设计 | [证据与图形](references/evidence.md)和[图形、字体与描述](references/publication.md) | 先核对数据与参考图。用图形直接呈现主比较，按用途选单图或整版。只要方案时交方案 |
 | “图太像表格”“读不懂”“整版单调”“补一个 panel” | [从单图到整版](references/publication.md)和[具体间距](references/layout.md) | 用指定母版和真实占位，按阅读顺序安排不同形式。局部修改不扩成重新设计 |
-| “假矢量”“恢复可编辑文字”“检查 PDF” | [矢量与文字](references/export.md) | 区分图像、数据几何、整行文字与实际试改。需要时用可选工具初筛，不凭后缀或字体判断 |
+| “假矢量”“字距异常”“检查 PDF” | [矢量与文字](references/export.md) | 先定位数据和文字分别在哪一层。只查结构就停在结构，不能凭后缀或字体判断可编辑性 |
+| “AI 里拆字”“分图挪不动”“交可编辑母版”“上次闪退了” | [Adobe Illustrator](references/illustrator.md)和[局部修改](references/revision.md) | 先查同版证据、用户文档和中断状态。仅在获准的副本中试改。原格式保存、关闭、重开后检查修改是否保留 |
 | “换到服务器画” | [跨机器工作](references/environments.md) | 保留绘图源和物理尺寸，分别核对渲染与目标软件试改 |
-| “补图注”“检查组图和正文是否一致” | [图注与交付](references/captions.md) | 对照最终版逐项核实，缺失的统计定义留作具体问题 |
+| “改图注”“合稿后图号变了”“放到 Word 里变糊了” | [图注与交付](references/captions.md) | 用内容确认版本。整图标题概括发现，分图首句说明展示内容。合稿时核对实际导出的图页 |
 
 ## 贯穿全程的判断
 

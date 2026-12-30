@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300pt" height="105pt" viewBox="0 0 300 105" font-family="Arial" font-size="12">
+  <g id="Panel_A">
+    <g id="Axes_A"><path d="M20 20V78H134" fill="none" stroke="#234567" stroke-width="1"/><path stroke="#234567" d="M18 45H22"/></g>
+    <g id="Data_A"><circle cx="54" cy="53" r="5" fill="#067876"/><circle cx="93" cy="35" r="5" fill="#067876"/></g>
+    <g id="Labels_A"><text id="a" x="4" y="16" font-weight="bold">a</text><text id="x" x="35" y="96">log<tspan font-size="9" baseline-shift="-3">2</tspan>(value)</text></g>
+  </g>
+  <g id="Panel_B">
+    <g id="Axes_B"><path d="M172 20V78H286" fill="none" stroke="#234567" stroke-width="1"/><path stroke="#234567" d="M170 45H174"/></g>
+    <g id="Data_B"><circle cx="209" cy="36" r="5" fill="#b94c29"/><circle cx="261" cy="56" r="5" fill="#b94c29"/></g>
+    <g id="Stats_B"><path d="M205 24H263" fill="none" stroke="#222"/><text id="test" x="205" y="18"><tspan font-style="italic">P</tspan> = 0.04</text></g>
+    <g id="Labels_B"><text id="b" x="153" y="16" font-weight="bold">b</text><text id="y" x="196" y="96">Rate (s<tspan font-size="9" baseline-shift="4">−1</tspan>)</text></g>
+  </g>
+</svg>

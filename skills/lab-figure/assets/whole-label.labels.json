@@ -1,0 +1,19 @@
+{
+  "binding": "id",
+  "labels": [
+    {"id":"heading","runs":[{"text":"Editable labels","face":"bold"}]},
+    {"id":"axis","runs":[{"text":"log"},{"text":"2","script":"sub"},{"text":"(RPKM)"}]},
+    {"id":"axis10","runs":[{"text":"log"},{"text":"10","script":"sub"},{"text":"(value)"}]},
+    {"id":"name","runs":[{"text":"m"},{"text":"6","script":"super"},{"text":"A level"}]},
+    {"id":"unit","runs":[{"text":"Rate (s"},{"text":"−1","script":"super"},{"text":")"}]},
+    {"id":"condition","runs":[{"text":"H"},{"text":"2","script":"sub"},{"text":"O / CO"},{"text":"2","script":"sub"}]},
+    {"id":"squared","runs":[{"text":"R","face":"italic"},{"text":"2","script":"super"},{"text":" = 0.81"}]},
+    {"id":"prob","runs":[{"text":"P","face":"italic"},{"text":" = 0.023"}]},
+    {"id":"plain","runs":[{"text":"Other"}]},
+    {"id":"vert","runs":[{"text":"log"},{"text":"2","script":"sub"},{"text":"(ratio)"}]},
+    {"id":"foot","runs":[{"text":"Typography sample"}]},
+    {"id":"center","runs":[{"text":"Centered"}]},
+    {"id":"tag","runs":[{"text":"X"}]},
+    {"id":"repeat","runs":[{"text":"X"}]}
+  ]
+}

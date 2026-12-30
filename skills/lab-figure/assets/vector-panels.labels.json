@@ -1,0 +1,10 @@
+{
+  "binding":"id",
+  "labels":[
+    {"id":"a","runs":[{"text":"a","face":"bold"}]},
+    {"id":"x","runs":[{"text":"log"},{"text":"2","script":"sub"},{"text":"(value)"}]},
+    {"id":"test","runs":[{"text":"P","face":"italic"},{"text":" = 0.04"}]},
+    {"id":"b","runs":[{"text":"b","face":"bold"}]},
+    {"id":"y","runs":[{"text":"Rate (s"},{"text":"−1","script":"super"},{"text":")"}]}
+  ]
+}

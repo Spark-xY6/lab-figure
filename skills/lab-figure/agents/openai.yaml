@@ -1,4 +1,4 @@
 interface:
   display_name: "Lab Figure"
-  short_description: "按实际位置设计论文图、A4 组版，识别假矢量与拆字，保护手工修改"
+  short_description: "论文绘图与组版，保留手改稿，核对 Illustrator 整框文字、分图和保存重开"
   default_prompt: "请用 $lab-figure 看这张论文图。指出最难读的比较，按当前单图或整图阶段给出最小修改建议，先别改原件。"

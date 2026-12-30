@@ -13,3 +13,13 @@
 !/skills/lab-figure/references/*.md
 !/skills/lab-figure/scripts/figure_delta.py
 !/skills/lab-figure/scripts/figure_layers.py
+!/skills/lab-figure/scripts/label_integrity.py
+!/skills/lab-figure/scripts/label_integrity_test.py
+!/skills/lab-figure/scripts/illustrator_labels.py
+!/skills/lab-figure/scripts/illustrator_native.jsx
+!/skills/lab-figure/scripts/vector_delivery.py
+!/skills/lab-figure/scripts/vector_delivery_test.py
+!/skills/lab-figure/assets/whole-label.svg
+!/skills/lab-figure/assets/whole-label.labels.json
+!/skills/lab-figure/assets/vector-panels.svg
+!/skills/lab-figure/assets/vector-panels.labels.json
